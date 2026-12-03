@@ -1,0 +1,192 @@
+/* =====================================================
+   PÁGINA DE DETALLE DE VIDEOJUEGO
+   (reemplaza al antiguo bloque ".detalle" de styles.css)
+   ===================================================== */
+.detalle {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 10px 50px;
+}
+
+/* Ruta de navegación */
+.det-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #b7c0d0;
+}
+.det-breadcrumb a { text-decoration: none; }
+.det-breadcrumb a:hover { text-decoration: underline; }
+
+/* Cabecera */
+.det-hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(240px, 380px) 1fr;
+    gap: 32px;
+    padding: 28px;
+    border-radius: 20px;
+    background: #202a3b;
+    border: 1px solid #35445d;
+    overflow: hidden;
+    isolation: isolate;
+}
+/* La portada se repite difuminada de fondo */
+.det-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--portada, none) center / cover no-repeat;
+    opacity: 0.2;
+    filter: blur(26px);
+    transform: scale(1.25);
+    z-index: -1;
+}
+.det-portada {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+.det-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+.det-titulo {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+/* Etiquetas de categoría */
+.det-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.det-chip {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    background: rgba(98, 230, 167, 0.12);
+    border: 1px solid rgba(98, 230, 167, 0.4);
+    color: #62e6a7;
+    transition: background 0.2s;
+}
+.det-chip:hover { background: rgba(98, 230, 167, 0.28); }
+
+/* Precio */
+.det-precio { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; }
+.det-precio-final { font-size: 36px; font-weight: bold; color: #ffffff; }
+.det-precio-antes { font-size: 18px; color: #9aa6bb; text-decoration: line-through; }
+.det-descuento {
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: #62e6a7;
+    color: #080d18;
+    font-weight: bold;
+}
+.det-proximo { margin: 0; font-size: 18px; font-weight: bold; color: #62e6a7; }
+.det-nota { display: block; margin-bottom: 8px; color: #9aa6bb; text-transform: uppercase; letter-spacing: 0.05em; font-size: 12px; }
+.det-plataformas { display: flex; flex-wrap: wrap; gap: 10px; }
+.det-plat {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid #35445d;
+    font-size: 14px;
+}
+
+/* Botones */
+.det-acciones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; }
+.det-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+}
+.det-btn:hover { transform: translateY(-2px); }
+.det-btn-principal { background: #62e6a7; color: #080d18; }
+.det-btn-principal:hover { background: #7df0b8; }
+.det-btn-sec { background: transparent; color: #ffffff; border-color: #62e6a7; }
+.det-btn-sec:hover { background: rgba(98, 230, 167, 0.15); }
+.det-volver { margin-top: 40px; }
+
+/* Secciones */
+.det-seccion { margin-top: 36px; }
+.det-seccion h2 { margin: 0 0 16px; font-size: 24px; color: #e4dede; }
+.det-seccion h2 i { color: #62e6a7; margin-right: 8px; }
+.det-texto {
+    margin: 0;
+    padding: 22px;
+    border-radius: 14px;
+    background: #202a3b;
+    border: 1px solid #35445d;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #d6dcea;
+}
+
+/* Video responsive 16:9 */
+.det-video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid #35445d;
+    background: #000000;
+}
+.det-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Ficha técnica */
+.det-ficha { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.det-ficha-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #202a3b;
+    border: 1px solid #35445d;
+}
+.det-ficha-item i { margin-top: 3px; font-size: 20px; color: #62e6a7; }
+.det-ficha-item small { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: #9aa6bb; }
+.det-ficha-item strong { font-size: 16px; color: #ffffff; }
+
+/* Móvil */
+@media (max-width: 800px) {
+    .det-hero { grid-template-columns: 1fr; padding: 18px; gap: 20px; }
+    .det-precio-final { font-size: 30px; }
+}
+
+/* Tema claro */
+body.tema-blanco .det-hero,
+body.tema-blanco .det-texto,
+body.tema-blanco .det-ficha-item {
+    background: #ffffff;
+    border-color: #dddddd;
+    color: #202a3b;
+}
+body.tema-blanco .det-titulo,
+body.tema-blanco .det-precio-final,
+body.tema-blanco .det-ficha-item strong,
+body.tema-blanco .det-seccion h2,
+body.tema-blanco .det-btn-sec { color: #202a3b; }
+body.tema-blanco .det-plat { background: #f3f5f9; border-color: #dddddd; color: #202a3b; }
+body.tema-blanco .det-breadcrumb,
+body.tema-blanco .det-nota,
+body.tema-blanco .det-ficha-item small { color: #55627a; }

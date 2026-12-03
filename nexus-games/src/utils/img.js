@@ -1,0 +1,1 @@
+export const img = (archivo) => `${import.meta.env.BASE_URL}img/${archivo}`;
