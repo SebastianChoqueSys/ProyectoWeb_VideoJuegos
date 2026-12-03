@@ -172,7 +172,38 @@ export default function Detalle() {
           <h2><i className="fa-solid fa-align-left"></i> Descripción</h2>
           <p className="det-texto">{d.descripcion}</p>
         </section>
+        
+      {/* Tabla Reqerimientos*/}
 
+      <section className="detalle-tabla">
+      <h3>Requisitos Básicos</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Dato</th>
+            <th>Detalle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sistema</td>
+            <td>Windows 10 / 11 64 bit</td>
+          </tr>
+          <tr>
+            <td>Graficos</td>
+            <td>OpenGL 2.0</td>
+          </tr>
+          <tr>
+            <td>RAM</td>
+            <td>32 GB</td>
+          </tr>
+          <tr>
+            <td>Almacenamiento</td>
+            <td>2GB </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
         {/* ===== Ficha técnica ===== */}
         {ficha.length > 0 && (
           <section className="det-seccion">
