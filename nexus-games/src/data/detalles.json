@@ -1,0 +1,604 @@
+{
+  "Ark": {
+    "archivoOriginal": "detalleArk.html",
+    "titulo": "Ark: Survival Evolved",
+    "video": "https://www.youtube.com/embed/aQM8yWoiy5s",
+    "descripcion": "Tras despertar en una misteriosa isla que da nombre a Ark Survival Evolved, el jugador deberá cazar, recolectar alimentos y recursos, investigar nuevas tecnologías o construir su propio refugio en una nueva aventura de supervivencia. ¿Su punto diferenciador? La caza y domesticación de dinosaurios leviatán y otras criaturas primitivas. ARK Survival Evolved, una isla de supervivencia y muchos, muchos dinosaurios.",
+    "ficha": {
+      "nombre": "Ark: Survival Evolved",
+      "desarrollador": "Studio Wildcard",
+      "editor": "Studio Wildcard",
+      "anio": "2017",
+      "genero": "Accion, Supervivencia",
+      "plataformas": "PC, PlayStation 4, Xbox, Nintendo Switch"
+    }
+  },
+  "BaldursGate": {
+    "archivoOriginal": "detalleBaldursGate.html",
+    "titulo": "Baldur's Gate 3",
+    "video": "https://www.youtube.com/embed/uXi0yQD9F1Y",
+    "descripcion": "El regreso de una de las sagas RPG más queridas por los jugadores de todo el mundo. Baldur's Gate 3 trae de vuelta el mejor rol de fantasía de la mano de Larian Studios, los autores de la no menos exitosa serie de aventuras roleras Divinity: Original Sin. En este nuevo RPG ambientado en la legendaria marca de Wizard of the Coast te enfrentas a la amenaza de los Azotamentes en la piel de un aventurero al que puedes diseñar con total libertad usando las 12 clases y 46 subclases de personaje disponibles en este juego de PC y PS5. Hay cientos de hechizos y habilidades únicas entre las que elegir para crear al héroe o villano de tus sueño, sintiendo que verdaderamente estás disfrutando de una partida de rol con tablero y dados.",
+    "ficha": {
+      "nombre": "Baldur's Gate 3",
+      "desarrollador": "Larian Studios",
+      "editor": "Larian Studios",
+      "anio": "2023",
+      "genero": "Rol, Accion RPG",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Battlefield": {
+    "archivoOriginal": "detalleBattlefield.html",
+    "titulo": "Battlefield",
+    "video": "https://www.youtube.com/embed/jay_3PAwF4I",
+    "descripcion": "Battlefield es una serie de videojuegos de disparos en primera persona desarrollada por DICE y publicada por Electronic Arts. La serie se centra en conflictos militares modernos y contemporáneos, ofreciendo experiencias multijugador masivas y campañas para un solo jugador.",
+    "ficha": {
+      "nombre": "Battlefield",
+      "desarrollador": "DICE",
+      "editor": "Electronic Arts",
+      "anio": "2002",
+      "genero": "Disparos en primera persona",
+      "plataformas": "PC, PlayStation, Xbox"
+    }
+  },
+  "COD-Black-Ops": {
+    "archivoOriginal": "detalleCOD-Black-Ops.html",
+    "titulo": "Call of Duty: Black Ops 3",
+    "video": "https://www.youtube.com/embed/qAUYNIDEJ6o",
+    "descripcion": "Call of Duty: Black Ops III - Descent es el tercer contenido descargable del shooter bélico de Treyarch. Presenta un episodio para la saga Zombi del videojuego, Gorod Krovi (ambientado en una Stalingrado donde habrá hasta dragones); así como cuatro nuevos mapas de combate multijugador: Cryogen (una prisión criogénica aislada), Berserk (una aldea vikinga congelada en el tiempo), Rumble (una futurista arena de combate robótica) y Empire (una revisión de la arena Raid disponible en Black Ops 2).",
+    "ficha": {
+      "nombre": "Call of Duty: Black Ops 3",
+      "desarrollador": "Treyarch",
+      "editor": "Activision",
+      "anio": "2016",
+      "genero": "Accion, Primera persona(FPS)",
+      "plataformas": "Exclusivo para PlayStation 5 y Xbox Series X"
+    }
+  },
+  "COD": {
+    "archivoOriginal": "detalleCOD.html",
+    "titulo": "Call of Duty",
+    "video": "https://www.youtube.com/embed/KjogZH7VWnE",
+    "descripcion": "Call of Duty es una serie de videojuegos de disparos en primera persona desarrollada por Infinity Ward y publicada por Activision. La serie se centra en conflictos militares modernos y contemporáneos.",
+    "ficha": {
+      "nombre": "Call of Duty",
+      "desarrollador": "Infinity Ward",
+      "editor": "Activision",
+      "anio": "2003",
+      "genero": "Disparos en primera persona",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Counter-Strike-2": {
+    "archivoOriginal": "detalleCounter-Strike-2.html",
+    "titulo": "Counter-Strike 2",
+    "video": "https://www.youtube.com/embed/QVctog5F_jY",
+    "descripcion": "Counter-Strike 2 es el avance técnico más importante en la historia de Counter-Strike, el exitoso videojuego de acción-shooter en primera persona multijugador de Valve. Llegará en verano, y como una actualización 100% gratuita de CS:GO, y por el momento no hay un listado completo de novedades, pero sí se avanza cómo la frecuencia de tics (o 'tickrate') ya no afecta al moverse, disparar o lanzar; cómo los mapas son más limpios, más brillantes y mejores; y cómo las granadas de humo ahora son objetos volumétricos dinámicos que interactúan con el entorno y reaccionan a la iluminación, los disparos y las explosiones.",
+    "ficha": {
+      "nombre": "Counter-Strike 2",
+      "desarrollador": "Valve",
+      "editor": "Valve",
+      "anio": "2023",
+      "genero": "Accion, Primera persona(FPS)",
+      "plataformas": "PC"
+    }
+  },
+  "Cyberpunk": {
+    "archivoOriginal": "detalleCyberpunk.html",
+    "titulo": "Cyberpunk 2077",
+    "video": "https://www.youtube.com/embed/BO8lX3hDU30",
+    "descripcion": "Cyberpunk 2077, que sale a la venta en diciembre de 2020 originalmente para PC, PS4, Xbox One y Stadia, es un videojuego RPG de mundo abierto desarrollado por los creadores de la serie The Witcher, CD Projekt Red, que se basa en un clásico juego de tablero llamado Cyberpunk 2020 y que es todo un clásico de los años 80 firmado por Mike Pondsmith. Lo que tendremos con este título de rol es un lanzamiento oscuro, con un argumento maduro y complejo, enormes opciones de juego y un desarrollo de la acción abierto en el que las decisiones del jugador marcan el rumbo de la partida.",
+    "ficha": {
+      "nombre": "Cyberpunk 2077",
+      "desarrollador": "CD Projekt RED",
+      "editor": "Bandai Namco",
+      "anio": "2020",
+      "genero": "Rol, Accion RPG",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Doom-Eternal": {
+    "archivoOriginal": "detalleDoom-Eternal.html",
+    "titulo": "Doom Eternal",
+    "video": "https://www.youtube.com/embed/TkcuRW9W0qw",
+    "descripcion": "DOOM Eternal es la secuela directa del galardonado Doom (2016) desarrollado por id Software, donde se busca ofrecer la mejor combinación de velocidad y potencia de fuego, dando todo un salto adelante en el mundo del combate en primera persona en avance continuo. En DOOM Eternal el jugador debe tomar el papel del Asesino de la Muerte (DOOM Slayer) y regresar para vengarse de las fuerzas del infierno en una entrega donde hay nuevos demonios y clásicos así como armas y habilidades potentes y novedosas. DOOM Eternal nos lleva a luchar por diferentes dimensiones.",
+    "ficha": {
+      "nombre": "Doom Eternal",
+      "desarrollador": "id Software",
+      "editor": "Bethesda",
+      "anio": "2022",
+      "genero": "Accion, Primera persona(FPS)",
+      "plataformas": "PC, PlayStation 4/5, Xbox Series X, Nintendo Switch"
+    }
+  },
+  "Dota2": {
+    "archivoOriginal": "detalleDota2.html",
+    "titulo": "Dota 2",
+    "video": "https://www.youtube.com/embed/s__Pd3yy_-0",
+    "descripcion": "DOTA 2 es la segunda entrega de Defense of the Ancients, cuyo desarrollo surge de la colaboración de Valve con Ice Frog. El juego, todo un éxito en los eSports, respeta los más de 100 héroes del juego original, junto con sus ítems y las distintas mejoras. DOTA 2 deja de lado el antiguo motor de Warcraft III y apuesta por el engine Source de la propia Valve.",
+    "ficha": {
+      "nombre": "Dota 2",
+      "desarrollador": "Valve",
+      "editor": "Valve",
+      "anio": "2013",
+      "genero": "Estrategia, MOBA",
+      "plataformas": "PC"
+    }
+  },
+  "Efootball": {
+    "archivoOriginal": "detalleEfootball.html",
+    "titulo": "eFootball",
+    "video": "https://www.youtube.com/embed/eCls6Vyk1ZQ",
+    "descripcion": "Konami da el salto al free-to-play con su saga de simulación de fútbol más icónica. eFootball permite a los jugadores disfrutar de partidos del deporte rey solo o con amigos recreados mediante el uso del motor gráfico Unreal Engine. El videojuego se lanzó al mercado con una gran carencia de contenidos y un estado de desarrollo que no generó entusiasmo entre los aficionados de Pro Evolution Soccer (Winning Eleven en Japón) del que busca ser su heredero.",
+    "ficha": {
+      "nombre": "eFootball",
+      "desarrollador": "Konami",
+      "editor": "Konamis",
+      "anio": "2021",
+      "genero": "Deportes",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch, Movil"
+    }
+  },
+  "EldenRing": {
+    "archivoOriginal": "detalleEldenRing.html",
+    "titulo": "Elden Ring",
+    "video": "https://www.youtube.com/embed/E3Huy2cdih0",
+    "descripcion": "Elden Ring es un misterioso videojuego en el que trabaja FromSoftware, padres de Dark Souls, y George R.R. Martin, autor de la saga de libros adaptada con éxito a televisión bajo el nombre de Juego de Tronos. Elden Ring es un juego de mundo abierto, que presumiblemente sigue a rajatabla los mandamientos de la serie creada por Hidetaka Miyazaki, y que está ambientado en la fantasía oscura occidental y que proponen una mirada más profunda del RPG en tercera persona.",
+    "ficha": {
+      "nombre": "Elden Ring",
+      "desarrollador": "FromSoftware",
+      "editor": "Bandai Namco",
+      "anio": "2022",
+      "genero": "Rol, Accion RPG",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "F123": {
+    "archivoOriginal": "detalleF123.html",
+    "titulo": "F1 23",
+    "video": "https://www.youtube.com/embed/wHNgoRCWqTg",
+    "descripcion": "F1 23 es el videojuego oficial de la temporada 2023 del Campeonato Mundial de Fórmula 1 desarrollado por Codemaster y Electronic Arts. El juego ofrece los circuitos, pilotos y equipos actualizados de F1 y en una actualización posterior llegará la F2 de 2023. La gran novedad en contenido es la inclusión de los circuitos de Las Vegas y Losail (Catar). El título introduce el nuevo modo de juego de F1 World, un centro con desafíos para un jugador y para el modo multijugador, para crear la experiencia de F1 definitiva. Además, el modo historia narrativo Braking Point está de vuelta tras la aparición en F1 21, con más drama y nuevos personajes. En PC, además, el videojuego tiene modo VR.",
+    "ficha": {
+      "nombre": "F1 23",
+      "desarrollador": "Codemasters",
+      "editor": "EA",
+      "anio": "2023",
+      "genero": "Deportes",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "FC27": {
+    "archivoOriginal": "detalleFC27.html",
+    "titulo": "FIFA 27",
+    "video": "https://www.youtube.com/embed/KWcqIP5DdLg",
+    "descripcion": "FIFA 27 es un videojuego de fútbol desarrollado por EA Sports. Es la última entrega de la serie FIFA, que permite a los jugadores experimentar partidos de fútbol realistas con gráficos avanzados y mecánicas de juego mejoradas.",
+    "ficha": {
+      "nombre": "FIFA 27",
+      "desarrollador": "EA Sports",
+      "editor": "Electronic Arts",
+      "anio": "2023",
+      "genero": "Deportes",
+      "plataformas": "PC, PlayStation, Xbox"
+    }
+  },
+  "FFVII": {
+    "archivoOriginal": "detalleFFVII.html",
+    "titulo": "Final Fantasy VII Remake",
+    "video": "https://www.youtube.com/embed/eHdaWMP7D2s",
+    "descripcion": "Final Fantasy VII Remake es la reimaginación de la obra clásica de Square Soft de 1998. Tras más de veinte años de espera, el ansiado remake llega en distintas partes, con esta primera comprendiendo el arco de Midgar y expandiendo los eventos que ahí se producen en la aventura original. Cloud, un ex-miembro de SOLDADO, se une al grupo ecoterrorista de Avalancha con el fin de detonar una bomba en el corazón del reactor Mako de Shinra, un extractor de la energía vital del planeta utilizado en pos del progreso y la tecnología.",
+    "ficha": {
+      "nombre": "Final Fantasy VII Remake",
+      "desarrollador": "Square Enix",
+      "editor": "Square Enix",
+      "anio": "2020",
+      "genero": "Rol, Accion RPG",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "FinalFantasyResonance": {
+    "archivoOriginal": "detalleFinalFantasyResonance.html",
+    "titulo": "Final Fantasy Resonance",
+    "video": "https://www.youtube.com/embed/IZvZYwQdXN8",
+    "descripcion": "Final Fantasy Resonance es un JRPG clásico en HD-2D que reimagina el pixel art de la saga con un estilo más vivo y cinematográfico. Recupera elementos icónicos —cristales, aeronaves, espers, moguris— para contar una historia nueva en la que un grupo de héroes usa visiones para desentrañar una amenaza que podría arrasarlo todo. Todo ello en un videojuego de rol y combates por turnos donde se apuesta por la estrategia y se puede invocar ecos de personajes legendarios para personalizar el equipo a fondo..",
+    "ficha": {
+      "nombre": "Final Fantasy Resonance",
+      "desarrollador": "Square Enix",
+      "editor": "Square Enix",
+      "anio": "2026",
+      "genero": "Rol, Combate por turnos",
+      "plataformas": "PC, PlayStation 5, Xbos Series X, Nintendo Switch 1/2"
+    }
+  },
+  "GOW": {
+    "archivoOriginal": "detalleGOW.html",
+    "titulo": "God of War Ragnarok",
+    "video": "https://www.youtube.com/embed/vtFhDrMIZjE",
+    "descripcion": "God of War: Ragnarok es la secuela del aclamado God of War (2018) y presenta un videojuego de acción y aventura de gran factura donde Kratos y Atreus deben viajar a cada uno de los Nueve Reinos que tanto echábamos de menos en el juego anterior, en busca de respuestas mientras las fuerzas asgardianas se preparan para la batalla profetizada que supondrá el fin del mundo. Por el camino, explorarán paisajes míticos increíbles y se enfrentarán a temibles enemigos, como monstruos y dioses nórdicos. La amenaza del Ragnarök está cada vez más cerca: \"Kratos y Atreus deben elegir entre su propia seguridad y la de los reinos\".",
+    "ficha": {
+      "nombre": "God of War Ragnarok",
+      "desarrollador": "Sony Santa Monica",
+      "editor": "Sony",
+      "anio": "2022",
+      "genero": "Accion y Aventura",
+      "plataformas": "PC, PlayStation 4/5"
+    }
+  },
+  "GTA6": {
+    "archivoOriginal": "detalleGTA6.html",
+    "titulo": "Grand Theft Auto VI",
+    "video": "https://www.youtube.com/embed/-UNJKxQZ6kw",
+    "descripcion": "GTA 6 es un videojuego de acción en mundo abierto que busca dar continuidad una década más a la muy exitosa saga desarrollada y editada por Rockstar Games, haciéndonos viajar hasta el estado de Leonida, una versión ficticia de Florida que incluye la ya conocida por los jugadores de PS2 y Xbox Vice City, inspirada en Miami, donde disfrutaremos de una historia protagonizada por Lucia y Jason, una especie de Bonnie & Clyde del siglo XXI; todo en una producción de enorme factura técnica en la que una vez más habrá mucha libertad de movimiento.",
+    "ficha": {
+      "nombre": "Grand Theft Auto VI",
+      "desarrollador": "RockStar Games",
+      "editor": "RockStar Games",
+      "anio": "2026",
+      "genero": "Accion y Aventura",
+      "plataformas": "Exclusivo para PlayStation 5 y Xbox Series X"
+    }
+  },
+  "GTAV": {
+    "archivoOriginal": "detalleGTAV.html",
+    "titulo": "Grand Theft Auto V",
+    "video": "https://www.youtube.com/embed/GpeNQnbDMtc",
+    "descripcion": "Grand Theft Auto V es un videojuego de acción y aventura desarrollado por Rockstar North y publicado por Rockstar Games. Ambientado en la ciudad ficticia de Los Santos, el juego sigue las historias de tres protagonistas mientras cometen delitos y se enfrentan a la vida criminal.",
+    "ficha": {
+      "nombre": "Grand Theft Auto V",
+      "desarrollador": "Rockstar North",
+      "editor": "Rockstar Games",
+      "anio": "2013",
+      "genero": "Acción y aventura",
+      "plataformas": "PC, PlayStation, Xbox"
+    }
+  },
+  "GodOfWarLaufey": {
+    "archivoOriginal": "detalleGodOfWarLaufey.html",
+    "titulo": "God of War: Laufey",
+    "video": "https://www.youtube.com/embed/HLMX2w3cwuE",
+    "descripcion": "God of War Laufey es un videojuego de acción y aventura en tercera persona protagonizado por Faye, que tras los eventos narrados en Ragnarok ha despertado en el Everywhen, un reino imposible donde los dioses muertos luchan por el control de una magia que desborda sus límites. Desde esta nueva perspectiva, el jugador explora un más allá vibrante y peligroso mientras Faye intenta proteger el legado que dejó a Kratos y Atreus, enfrentándose a deidades hostiles como Sekhmet o Begtse, provenientes de distintas mitologías del mundo. Su combate combina agilidad letal, dominio aéreo y un uso devastador de la espada encantada, junto con poderes de alma amplificados por la antigua magia de los Jötnar. La travesía se enriquece con la compañía de Phranque y Rue, aliados que aportan humor, misterio y nuevas posibilidades tácticas.",
+    "ficha": {
+      "nombre": "God of War: Laufey",
+      "desarrollador": "Sony Santa Monica",
+      "editor": "Sony",
+      "anio": "2026",
+      "genero": "Accion y Aventura",
+      "plataformas": "Exclusivo para PlayStation 5"
+    }
+  },
+  "Horizon": {
+    "archivoOriginal": "detalleHorizon.html",
+    "titulo": "Horizon Zero Dawn",
+    "video": "https://www.youtube.com/embed/lwI6-jKlsO0",
+    "descripcion": "Horizon Zero Dawn: Complete Edition es la edición GOTY (juego del año) del videojuego Horizon: Zero Dawn, que incluye el juego base para PS4 protagonizado por Aloy, más el DLC The Frozen Wilds. Esta edición especial también cuenta con otros contenidos descargables de la Edición Deluxe, el arte del juego, un tema para PlayStation 4, el traje Carja Storm Ranger, el arco Carja Mighty, el paquete de comerciante Carja, el traje de Banuk Trailblazer, el arco Banuk Culling, el paquete de viajero Banuk y el conjunto de guardián Nora.",
+    "ficha": {
+      "nombre": "Horizon Zero Dawn",
+      "desarrollador": "Guerrilla Games",
+      "editor": "Sony",
+      "anio": "2017",
+      "genero": "Accion y Aventura",
+      "plataformas": "PC, PlayStatin 4/5"
+    }
+  },
+  "HotS": {
+    "archivoOriginal": "detalleHotS.html",
+    "titulo": "Heroes of the Storm",
+    "video": "https://www.youtube.com/embed/KBBUVUmzxKk",
+    "descripcion": "Blizzard lleva a los héroes y villanos de Diablo, StarCraft y Warcraft a un nuevo campo de batalla, el de los MOBA, con este Heroes of the Storm para PC. Un videojuego de acción estratégica 5 vs 5 que permite combatir en varios escenarios con sus propias particularidades. Obtén el poder de los dioses dominando sus templos, desata un holocausto nuclear sobre las cabezas de tus enemigos, o invoca a un temible gólem de sangre recogiendo calaveras en este juego free-to-play Tyrael, Kerrigan, Jim Raynor, Diablo, Thrall, Zagara, Illidan y tantos otros personajes míticos de Blizzard se dan cita en HotS, un videojuego que no se olvida tampoco de sagas míticas del estudio, como Lost Vikings, o el más reciente Overwatch, con personajes como Lucio y Tracer también combatiendo en el Nexo. Con el oro que recoges en las partidas puedes adquirir nuevas monturas o apariencias especiales para los personajes; también iniciarte en luchas especiales gracias a las Trifulcas.",
+    "ficha": {
+      "nombre": "Heroes of the Storm",
+      "desarrollador": "Blizzard",
+      "editor": "Activision Blizzard",
+      "anio": "2015",
+      "genero": "Estrategia, MOBA",
+      "plataformas": "PC"
+    }
+  },
+  "L4D2": {
+    "archivoOriginal": "detalleL4D2.html",
+    "titulo": "Left 4 Dead 2",
+    "video": "https://www.youtube.com/embed/p--T5JBrpjY",
+    "descripcion": "Left 4 Dead 2 es un videojuego de disparos cooperativo en primera persona desarrollado por Valve Corporation. El juego se centra en la supervivencia de cuatro jugadores mientras luchan contra hordas de zombis y otras criaturas infectadas en un mundo post-apocalíptico.",
+    "ficha": {
+      "nombre": "Left 4 Dead 2",
+      "desarrollador": "Valve Corporation",
+      "editor": "Valve Corporation",
+      "anio": "2009",
+      "genero": "Disparos en primera persona, Cooperativo",
+      "plataformas": "PC, Xbox 360, Mac OS X, Linux"
+    }
+  },
+  "LOL": {
+    "archivoOriginal": "detalleLOL.html",
+    "titulo": "League of Legends",
+    "video": "https://www.youtube.com/embed/p4QG59y6FGE",
+    "descripcion": "League of Legends, normalmente llamado simplemente LoL, es un videojuego MOBA con formato free to play (LoL se puede descargar gratis) firmado por Riot Games e inspirado en el mod de Warcraft III \"Defense of the Ancients\". Desde 2009 se ha convertido en uno de los videojuegos más populares de todos los tiempos, con decenas de millones de jugadores diarios; preferido indiscutible en Twitch y un referente clave en el campo de los eSports por sus múltiples campeonatos de LoL y competiciones.",
+    "ficha": {
+      "nombre": "League of Legends",
+      "desarrollador": "Riot Games",
+      "editor": "Riot Games",
+      "anio": "2009",
+      "genero": "Estrategia, MOBA",
+      "plataformas": "PC"
+    }
+  },
+  "MaddenNFL24": {
+    "archivoOriginal": "detalleMaddenNFL24.html",
+    "titulo": "Madden NFL 24",
+    "video": "https://www.youtube.com/embed/oCwfUE-dUrI",
+    "descripcion": "El mejor fútbol americano de EA Sports vuelve con Madden NFL 24, un simulador sobre el deporte de contacto que llega a PC, PlayStation y Xbox con amplias novedades. Los movimientos más realistas de los personajes y una IA más inteligente dan al jugador el control necesario para ejecutar sus estrategias de juego con la confianza necesaria para dominar a cualquier rival.",
+    "ficha": {
+      "nombre": "Madden NFL 24",
+      "desarrollador": "EA Tiburon",
+      "editor": "EA Sportss",
+      "anio": "2023",
+      "genero": "Deportes",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Minecraft": {
+    "archivoOriginal": "detalleMinecraft.html",
+    "titulo": "Minecraft",
+    "video": "https://www.youtube.com/embed/mxHIFijxTZY",
+    "descripcion": "Minecraft es un juego de mundo abierto que permite a los jugadores explorar diferentes mundos, recolectar recursos, construir estructuras y enfrentarse a diferences mounstros(mobs).",
+    "ficha": {
+      "nombre": "Minecraft",
+      "desarrollador": "Mojang Studios",
+      "editor": "Microsoft",
+      "anio": "2011",
+      "genero": "Mundo abierto",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch, móviles"
+    }
+  },
+  "MobileLegends": {
+    "archivoOriginal": "detalleMobileLegends.html",
+    "titulo": "Mobile Legends: Bang Bang",
+    "video": "https://www.youtube.com/embed/mbXt3PShWhE",
+    "descripcion": "Mobile Legends: Bang Bang es un videojuego de acción y estrategia multijugador en arena de combate en línea (MOBA) de formato 5 contra 5, diseñado específicamente para dispositivos móviles. Las partidas tienen una duración rápida de aproximadamente 10 a 15 minutos, donde dos equipos compiten en un mapa de tres líneas con el objetivo de destruir la base o nexo enemigo. Los jugadores eligen entre un catálogo amplio de héroes divididos en roles como Tanque, Asesino, Mago, Tirador, Apoyo y Combatiente, trabajando en equipo para tomar objetivos estratégicos y derrotar a sus oponentes.",
+    "ficha": {
+      "nombre": "Mobile Legends: Bang Bang",
+      "desarrollador": "Moonton",
+      "editor": "Activision Moonton",
+      "anio": "2016",
+      "genero": "Estrategia, MOBA",
+      "plataformas": "Movil"
+    }
+  },
+  "NBA2K24": {
+    "archivoOriginal": "detalleNBA2K24.html",
+    "titulo": "NBA 2K24",
+    "video": "https://www.youtube.com/embed/7t0IQisJubM",
+    "descripcion": "Reúne a tu equipo y experimenta el pasado, el presente y el futuro de la cultura del baloncesto en NBA 2K24. La nueva entrega del simulador del deporte de la canasta regresa un año más, esta garantizando al jugador disfrutar de una acción pura y auténtica y de opciones ilimitadas de personalización del modo MiJugador en MiCarrera, poder coleccionar una plantilla increíble de leyendas en MyTeam y volver a sentir sus momentos favoritos como GM o Comisionado en Mi NBA. Se han producido mejoras importantes a nivel de juego sin balón, así como retoques al siempre complejo juego al poste.",
+    "ficha": {
+      "nombre": "NBA 2K24",
+      "desarrollador": "Visual Concepts",
+      "editor": "2K Sports",
+      "anio": "2023",
+      "genero": "Deportes",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Overwatch-2": {
+    "archivoOriginal": "detalleOverwatch-2.html",
+    "titulo": "Overwatch 2",
+    "video": "https://www.youtube.com/embed/lkTHRdZzl1o",
+    "descripcion": "Overwatch 2 es una secuela o relanzamiento del hero arena homónimo de Blizzard Entertainment: un multijugador competitivo que se pasa al formato 5 vs. 5 y moderniza multitud de aspectos del original que se habían quedado desactualizados frente a los estándares del género, tales como la monetización, los sistemas de progresión e incluso algunas mecánicas que afectan al desarrollo de la partida. Y lo que es aún más destacable, amplía notablemente su oferta JcE con un modo campaña.",
+    "ficha": {
+      "nombre": "Overwatch 2",
+      "desarrollador": "Blizzard",
+      "editor": "Blizzard",
+      "anio": "2022",
+      "genero": "Accion, Primera persona(FPS)",
+      "plataformas": "PC, PlayStation 5, Xbox Series X, Nintendo Switch"
+    }
+  },
+  "PhantomBladeZero": {
+    "archivoOriginal": "detallePhantomBladeZero.html",
+    "titulo": "Phantom Blade Zero",
+    "video": "https://www.youtube.com/embed/WDP3v0ulE0o",
+    "descripcion": "Phantom Blade Zero es un videojuego de rol y acción hack & slash donde somos Soul, un asesino de élite al servicio de una organización escurridiza pero poderosa conocida simplemente como \"La Orden\" que fue incriminado por un crimen que no cometió. Ahora, debe encontrar la mente maestra detrás de todo esto antes de que se le acabe el tiempo, aunque eso implique viajar por un sombrío mundo semiabierto luchando contra enemigos poderosos y monstruosidades inhumanas. Por suerte, se les podrá combatir combatirles haciendo uso de habilidades de kung-fu.",
+    "ficha": {
+      "nombre": "Phantom Blade Zero",
+      "desarrollador": "S-Game",
+      "editor": "S-Game",
+      "anio": "2026",
+      "genero": "Accion y Aventura",
+      "plataformas": "PC y PlayStation 5"
+    }
+  },
+  "Pokemon": {
+    "archivoOriginal": "detallePokemon.html",
+    "titulo": "Pokemon Unite",
+    "video": "https://www.youtube.com/embed/wVFnPHyAyPg",
+    "descripcion": "Pokémon Unite es un videojuego de acción MOBA, similar a League of Legends, en que los usuarios han de competir en equipos de 5c5 controlando a criaturas como Pikachu, Charizard y compañía. Se trata de un desarrollo para Nintendo Switch y móviles firmado por TiMi Studios, responsables de exitosas propuestas en el plano de iOS y Android como Call of Duty: Mobile.",
+    "ficha": {
+      "nombre": "Pokemon Unite",
+      "desarrollador": "Timi Studios",
+      "editor": "Nintendo",
+      "anio": "2021",
+      "genero": "Estrategia, MOBA",
+      "plataformas": "Movil, Nintendo Switch"
+    }
+  },
+  "RDR2": {
+    "archivoOriginal": "detalleRDR2.html",
+    "titulo": "Red Dead Redemption 2",
+    "video": "https://www.youtube.com/embed/Dw_oH5oiUSE",
+    "descripcion": "Red Dead Redemption 2 es un videojuego de mundo abierto ambientado en el corazón de América en el año 1899 y desarrollado por Rockstar, creadores de GTA V y Red Dead Redemption entre otros premiados títulos de perfil sandbox. La historia de Arthur Morgan, (no Nate Harlow héroe de Red Dead Revolver, ni tampoco John Marston, el protagonista del Redemption original) es una aventura western con una extraordinaria atmósfera y ambientación muy cuidada y centrada en la naturaleza que, además de modo individual de juego, también presenta multijugador centrado en seguir la senda de GTA Online.",
+    "ficha": {
+      "nombre": "Red Dead Redemption 2",
+      "desarrollador": "RockStar Games",
+      "editor": "Take 2",
+      "anio": "2019",
+      "genero": "Accion y Aventura",
+      "plataformas": "PC, PlayStation 4/5, Xbox One/Series X"
+    }
+  },
+  "RocketLeague": {
+    "archivoOriginal": "detalleRocketLeague.html",
+    "titulo": "Rocket League",
+    "video": "https://www.youtube.com/embed/OSZi1duGpIQ",
+    "descripcion": "Rocket League combina de forma espectacular las carreras de coches con el fútbol, proponiéndonos enfrentarnos a los rivales en intensos duelos en los que prácticamente todo está permitido. El concepto del manejo es totalmente arcade, apoyándose en un concepto de la física totalmente exagerado que le sienta de maravilla a los intensos encuentros de cinco minutos que duran en Rocket League. En resumen, auténticos bólidos, fútbol y propulsores para un juego multijugador muy divertido.",
+    "ficha": {
+      "nombre": "Rocket League",
+      "desarrollador": "Psyonix",
+      "editor": "Psyonix",
+      "anio": "2015",
+      "genero": "Deportes",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Rust": {
+    "archivoOriginal": "detalleRust.html",
+    "titulo": "Rust",
+    "video": "https://www.youtube.com/embed/LGcECozNXEw",
+    "descripcion": "Una aventura de supervivencia cruel y salvaje. Esta es la mejor forma de definir a Rust, un survival sandbox con elementos de acción que nos propone sobrevivir en un mundo posapocalíptico en el que tu mayor enemigo son los otros jugadores. Podrían cooperar, podrán trabajar en equipo para crear un mundo mejor, pero este juego de los autores de Garry's Mod muestra la peor cara del hombre, enfrentándote a otros jugadores por unos pocos recursos, mejores armas, o el simple placer de cazar.",
+    "ficha": {
+      "nombre": "Rust",
+      "desarrollador": "Facepunch Studios",
+      "editor": "Facepunch Studios",
+      "anio": "2018",
+      "genero": "Accion, Supervivencia",
+      "plataformas": "PC, PlayStation 4, Xbox"
+    }
+  },
+  "Skyrim": {
+    "archivoOriginal": "detalleSkyrim.html",
+    "titulo": "The Elder Scrolls V: Skyrim",
+    "video": "https://www.youtube.com/embed/JSRtYpNRoN0",
+    "descripcion": "Skyrim regresa por su décimo aniversario con una edición especial que trae consigo más de 500 contenidos extra nacidos del Club de Creación, la plataforma en la que fans y artistas de todo el mundo colaboran con la propia Bethesda para dar vida a nuevos contenidos. Este es el principal reclamo de The Elder Scrolls V: Skyrim Anniversary Edition, que por otro lado mantiene intacto el acabado gráfico de la Special Edition, con algunos retoques aquí y allá, y mejorando también los tiempos de carga.",
+    "ficha": {
+      "nombre": "The Elder Scrolls V: Skyrim",
+      "desarrollador": "Bethesda Game Studios",
+      "editor": "Bethesda",
+      "anio": "2021",
+      "genero": "Rol, Accion RPG",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Smite": {
+    "archivoOriginal": "detalleSmite.html",
+    "titulo": "Smite",
+    "video": "https://www.youtube.com/embed/kqrFNGLyfp8",
+    "descripcion": "SMITE es un juego de acción y estrategia de estilo MOBA que enfrenta a los dioses de la mitología antigua, con deidades de la cultura griega, romana, egipcia e incluso nórdica. También destaca por mostrar su acción desde una perspectiva en tercera, y no a través de la tradicional vista isométrica",
+    "ficha": {
+      "nombre": "Smite",
+      "desarrollador": "Hi-Rez Studios",
+      "editor": "Hi-Rez Studios",
+      "anio": "2014",
+      "genero": "Estrategia, MOBA",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Subnautica": {
+    "archivoOriginal": "detalleSubnautica.html",
+    "titulo": "Subnautica",
+    "video": "https://www.youtube.com/embed/BtP8r8nRfko",
+    "descripcion": "Fascinante propuesta independiente de supervivencia submarina en la que nos encontramos en planeta alienígena tras estrellarse la nave que nos transportaba. Perdidos, solos y sin nada que nos permita tener un mínimo de esperanza, tenemos que comenzar nuestras sesiones de buceo tratando de dar con los primeros recursos que nos permitan salir adelante. Desciende a las profundidades de un mundo submarino extraterrestre lleno de belleza, especies desconocidas y peligros en Subnautica. El videojuego permite crear equipamiento, pilotar submarinos, terraformar lo que nos encontremos bajo las aguas, explorar exuberantes arrecifes de coral o volcanes e ir progresando mientras creamos naves submarinas y bases cada vez más sofisticadas.",
+    "ficha": {
+      "nombre": "Subnautica",
+      "desarrollador": "Unknown Worlds",
+      "editor": "Unknown Worlds",
+      "anio": "2018",
+      "genero": "Accion, Supervivencia",
+      "plataformas": "PC, PlayStation 4, Xbox, Nintendo Switch"
+    }
+  },
+  "TheForest": {
+    "archivoOriginal": "detalleTheForest.html",
+    "titulo": "The Forest",
+    "video": "https://www.youtube.com/embed/7mwn5U2PNvk",
+    "descripcion": "El único superviviente tras un accidente de avión deberá buscar la forma de mantenerse con vida en este The Forest, un survival-horror de corte abierto ambientado en una misteriosa isla poblada por una terrible sociedad de mutantes caníbales. The Forest es un videojuego donde nada es lo que parece, con abundantes peligros a los que deberemos resistir mientras crecemos y construimos nuestra base. Un buen representante del género del crafting y la supervivencia, pero con una aproximación al terror.",
+    "ficha": {
+      "nombre": "The Forest",
+      "desarrollador": "Endnight Games",
+      "editor": "Endnight Games",
+      "anio": "2018",
+      "genero": "Accion, Supervivencia",
+      "plataformas": "PC, PlayStation 4"
+    }
+  },
+  "Uncharted": {
+    "archivoOriginal": "detalleUncharted.html",
+    "titulo": "Uncharted 4: A Thief's End",
+    "video": "https://www.youtube.com/embed/hh5HV4iic1Y",
+    "descripcion": "Uncharted 4: El Desenlace del Ladrón es un juego exclusivo de PS4 creado por Naughty Dog, y editado por Sony Interactive Entertainment. Un videojuego que viene a cerrar las aventuras del conocido buscador de tesoros tan conocido en consolas PlayStation. El título es una aventura de acción y exploración en tercera persona protagonizada por Nathan Drake, que en esta entrega de la saga se plantea un dilema existencial tras todas las hazañas vividas en los anteriores videojuegos. De hecho ahondamos en el pasado del héroe, puesto que a lo largo de la campaña conocemos a su hermano Sam Drake, una de las grandes novedades y un punto de mucha importancia a la hora de ahondar en la fascinante génesis de este auténtico Indiana Jones de las videoconsolas.",
+    "ficha": {
+      "nombre": "Uncharted 4: A Thief's End",
+      "desarrollador": "Naughty Dog",
+      "editor": "Sony",
+      "anio": "2016",
+      "genero": "Accion y Aventura",
+      "plataformas": "PlayStation 4"
+    }
+  },
+  "Valheim": {
+    "archivoOriginal": "detalleValheim.html",
+    "titulo": "Valheim",
+    "video": "https://www.youtube.com/embed/mv7uOLHCst8",
+    "descripcion": "Valheim es un videojuego de acción, supervivencia y exploración ambientado en un mundo fantástico, inspirado en la mitología nórdica y en la cultura vikinga. Iron Gate AB desarrolla un título en busca de valientes jugadores, capaces de aventurarse en bosques, prados y montañas para conseguir materiales valiosos que creen mejores armas y amaduras, incluso un poderoso barco para navengar por los grandes océanos en busca de nuevas tierras solos o en multijugador.",
+    "ficha": {
+      "nombre": "Final Fantasy Resonance",
+      "desarrollador": "Iron Gate AB",
+      "editor": "Coffee Stain Publishing",
+      "anio": "2026",
+      "genero": "Accion, Supervivencia",
+      "plataformas": "PC, PlayStation 5, Xbos Series X, Nintendo Switch 2"
+    }
+  },
+  "Valorant": {
+    "archivoOriginal": "detalleValorant.html",
+    "titulo": "Valorant",
+    "video": "https://www.youtube.com/embed/Wrdh5HrOCMc",
+    "descripcion": "Valorant (antes conocido bajo el nombre en clave de Project A) es un videojuego de acción y disparos táctico en primera persona desarrollado por Riot Games, autores de League of Legends, ambientado en el universo del MOBA. El FPS está ambientado en una hermosa versión de la Tierra en el futuro cercano, y dispone de un letal elenco de personajes, cada uno con habilidades únicas con las que crear oportunidades tácticas para demostrar su destreza con las armas en partidas 5c5.",
+    "ficha": {
+      "nombre": "Valorant",
+      "desarrollador": "Riot Games",
+      "editor": "Riot Games",
+      "anio": "2020",
+      "genero": "Accion, Primera persona(FPS)",
+      "plataformas": "PC, PlayStation 5, Xbox Series X, Mobil"
+    }
+  },
+  "Witcher": {
+    "archivoOriginal": "detalleWitcher.html",
+    "titulo": "The Witcher 3: Wild Hunt",
+    "video": "https://www.youtube.com/embed/TZ_G6XiHoUA",
+    "descripcion": "The Witcher 3: Wild Hunt es la tercera entrega de la serie The Witcher (basada en los cuentos y novelas de fantasía creada por el escritor polaco Andrzej Sapkowski), que nos devuelve al conocido cazador de bestias Geralt de Rivia en una nueva aventura. En esta ocasión enfrentándose a la famosa Cacería Salvaje que le da nombre, y que se convierte en un desafío de dimensiones colosales para la primera incursión de la serie RPG del estudio polaco CD Projekt Red en los videojuegos de mundo abierto. El brujo retorna en mejor forma que nunca para un título que se alza con infinidad de premios a lo mejor del año, entre ellos el de 3DJuegos por parte de la revista y de los lectores.",
+    "ficha": {
+      "nombre": "The Witcher 3: Wild Hunt",
+      "desarrollador": "CD Projekt RED",
+      "editor": "Bandai Namco",
+      "anio": "2015",
+      "genero": "Rol, Accion RPG",
+      "plataformas": "PC, PlayStation, Xbox, Nintendo Switch"
+    }
+  },
+  "Wolverine": {
+    "archivoOriginal": "detalleWolverine.html",
+    "titulo": "Marvel's Wolverine",
+    "video": "https://www.youtube.com/embed/4FyDj7aptRA",
+    "descripcion": "Marvel's Wolverine es un videojuego de acción que tiene al mutante con garras de adamantium como protagonista, invitándonos a conocer una toma original y oscura de Logan (interpretado por Liam McIntyre), donde el héroe debe excavar en un pasado secreto mientras se enfrenta a un implacable ataque de enemigos.",
+    "ficha": {
+      "nombre": "Marvel's Wolverine",
+      "desarrollador": "Insomniac Games",
+      "editor": "Sony Interactive Entertainment",
+      "anio": "2026",
+      "genero": "Accion y Aventura",
+      "plataformas": "Exclusivo para PlayStation 5"
+    }
+  },
+  "Zelda": {
+    "archivoOriginal": "detalleZelda.html",
+    "titulo": "The Legend of Zelda: Breath of the Wild",
+    "video": "https://www.youtube.com/embed/574O5cwUo-Q",
+    "descripcion": "El videojuego más grande en la historia de Nintendo. Esta es la carta de presentación de The Legend of Zelda: Breath of the Wild para Wii U y Switch, una épica aventura que lleva la acción de esta veterana franquicia a un gigantesco mundo abierto que podemos explorar con total libertad. ¡No hay límites! Link puede coger un caballo, o cualquier otra montura, y explorar la nueva Hyrule siguiendo el orden que desee el jugador, pues la historia ya no sigue un camino lineal.",
+    "ficha": {
+      "nombre": "The Legend of Zelda: Breath of the Wild",
+      "desarrollador": "Nintendos",
+      "editor": "Nintendo",
+      "anio": "2017",
+      "genero": "Accion y Aventura",
+      "plataformas": "Nintendo Switch 1/2"
+    }
+  }
+}
