@@ -172,6 +172,28 @@
     .det-hero { grid-template-columns: 1fr; padding: 18px; gap: 20px; }
     .det-precio-final { font-size: 30px; }
 }
+/* Tabla d requisito*/
+.detalle-tabla {
+  margin-top: 2rem;
+}
+
+.detalle-tabla table {
+  width: 100%;
+  max-width: 500px;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+  text-align: left;
+}
+
+.detalle-tabla th,
+.detalle-tabla td {
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.detalle-tabla th {
+  background-color: rgba(255, 255, 255, 0.1);
+}
 
 /* Tema claro */
 body.tema-blanco .det-hero,
